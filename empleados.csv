@@ -1,0 +1,251 @@
+﻿id_persona,perfil_profesional,puesto_actual,antiguedad_empresa_meses,experiencia_laboral_meses,modalidad_trabajo,tamano_empresa,capacitacion_anual_horas,carga_trabajo,calidad_trabajo,cumplimiento_objetivos,productividad,colaboracion_laboral,iniciativa,indice_desempeno,desempeno_laboral
+P0251,Experiencia de usuario,Investigador UX,17,43,Presencial,Grande,30,3,4,4,4,5,3,4.0,Favorable
+P0252,Experiencia de usuario,Investigador UX,29,43,Híbrido,Grande,34,5,4,3,3,4,4,3.55,Favorable
+P0253,Desarrollador,Desarrollador web,25,45,Presencial,Grande,73,4,4,2,4,4,5,3.65,Favorable
+P0254,Desarrollador,Desarrollador de software,11,22,Presencial,Pequeña,9,3,4,5,3,4,4,4.05,Favorable
+P0255,Experiencia de usuario,Diseñador UX,65,84,Presencial,Mediana,51,2,4,3,2,2,3,2.9,Requiere mejora
+P0256,Desarrollador,Ingeniero de aplicaciones,19,23,Presencial,Mediana,52,3,4,3,4,3,3,3.45,Favorable
+P0257,Desarrollador,Desarrollador web,39,42,Remoto,Mediana,30,4,2,2,2,2,3,2.15,Requiere mejora
+P0258,Experiencia de usuario,Investigador UX,26,38,Presencial,Grande,16,5,4,2,3,4,3,3.15,Favorable
+P0259,Desarrollador,Ingeniero de aplicaciones,98,104,Remoto,Grande,12,3,4,4,2,4,3,3.45,Favorable
+P0260,Desarrollador,Desarrollador de software,19,42,Presencial,Mediana,120,5,2,2,2,2,2,2.0,Requiere mejora
+P0261,Desarrollador,Desarrollador web,11,26,Híbrido,Mediana,30,3,4,3,3,3,2,3.1,Favorable
+P0262,Ciencia de datos,Científico de datos,8,23,hibrido,Mediana,16,2,5,4,5,5,5,4.75,Favorable
+P0263,Desarrollador,Ingeniero de aplicaciones,12,20,Híbrido,Grande,57,2,3,4,3,3,4,3.4,Favorable
+P0264,Experiencia de usuario,Investigador UX,13,20,Híbrido,Mediana,26,1,4,3,4,4,4,3.75,Favorable
+P0265,Desarrollador,Desarrollador de software,10,19,Híbrido,Grande,58,4,4,4,4,5,4,4.15,Favorable
+P0266,Desarrollador,Ingeniero de aplicaciones,18,22,PRESENCIAL,Pequeña,28,3,4,3,4,4,3,3.6,Favorable
+P0267,Experiencia de usuario,Investigador UX,17,24,Presencial,Mediana,25,2,1,1,2,2,2,1.5,Requiere mejora
+P0268,Desarrollador,Desarrollador web,9,12,Híbrido,Mediana,15,2,4,4,5,4,3,4.05,Favorable
+P0269,Desarrollador,Ingeniero de aplicaciones,15,38,Híbrido,Mediana,37,4,3,3,3,4,3,3.15,Favorable
+P0270,Experiencia de usuario,Diseñador de producto,10,12,Híbrido,Grande,41,3,5,5,5,5,5,5.0,Favorable
+P0271,Desarrollador,Desarrollador web,19,44,Híbrido,Pequeña,57,4,2,3,2,3,3,2.55,Requiere mejora
+P0272,Experiencia de usuario,Investigador UX,20,55,Presencial,Pequeña,16,2,4,3,5,3,3,3.65,Favorable
+P0273,Ciencia de datos,Especialista en analítica,10,17,Presencial,Mediana,39,4,2,1,4,4,3,2.6,Requiere mejora
+P0274,Ciencia de datos,Analista de datos,11,24,Híbrido,Pequeña,24,3,2,1,3,1,3,1.95,Requiere mejora
+P0275,Desarrollador,Ingeniero de aplicaciones,35,37,Híbrido,Pequeña,19,4,4,5,3,5,5,4.35,Favorable
+P0276,Desarrollador,Desarrollador web,11,23,Presencial,Mediana,21,1,2,2,3,3,1,2.2,Requiere mejora
+P0277,Desarrollador,Desarrollador de software,58,90,Remoto,Pequeña,38,4,5,4,5,3,4,4.3,Favorable
+P0278,Ciberseguridad,Especialista en ciberseguridad,9,17,Híbrido,Mediana,78,5,5,4,4,4,5,4.4,Favorable
+P0279,Ciberseguridad,Analista de seguridad,11,30,Presencial,Mediana,41,5,4,3,2,4,5,3.5,Favorable
+P0280,Desarrollador,Ingeniero de aplicaciones,29,51,Híbrido,,56,4,4,3,4,3,4,3.6,Favorable
+P0281,Ciberseguridad,Especialista en ciberseguridad,21,24,Presencial,Mediana,81,3,4,3,2,3,2,2.9,Requiere mejora
+P0282,Desarrollador,Ingeniero de aplicaciones,8,10,Híbrido,Grande,41,4,4,5,4,3,3,3.95,Favorable
+P0283,Ciencia de datos,Especialista en analítica,22,23,Híbrido,Mediana,53,3,2,3,2,3,4,2.7,Requiere mejora
+P0284,Desarrollador,Desarrollador web,87,105,Híbrido,Mediana,36,2,4,4,5,2,3,3.75,Favorable
+P0285,Ciberseguridad,Analista de seguridad,11,20,Presencial,Mediana,44,3,1,2,1,3,5,2.15,Requiere mejora
+P0286,Desarrollador,Desarrollador de software,8,17,Presencial,Pequeña,16,4,3,4,3,4,4,3.55,Favorable
+P0287,Experiencia de usuario,Investigador UX,39,48,Remoto,Grande,69,3,4,3,3,2,4,3.25,Favorable
+P0288,Ciencia de datos,Científico de datos,25,27,Remoto,Mediana,56,2,4,4,3,5,4,3.95,Favorable
+P0289,Ciencia de datos,Analista de datos,24,29,Remoto,Mediana,45,4,2,3,3,4,3,2.9,Requiere mejora
+P0290,Ciencia de datos,Especialista en analítica,29,39,Presencial,Mediana,34,1,3,3,3,4,3,3.15,Favorable
+P0291,Ciencia de datos,Científico de datos,7,18,Presencial,Grande,20,2,3,3,3,4,3,3.15,Favorable
+P0292,Desarrollador,Desarrollador web,15,16,Presencial,Grande,26,4,4,3,3,4,3,3.4,Favorable
+P0293,Ciberseguridad,Analista de seguridad,16,30,Presencial,Grande,64,1,3,4,3,3,4,3.4,Favorable
+P0294,Ciencia de datos,Especialista en analítica,14,25,Presencial,Mediana,51,2,3,3,4,3,3,3.2,Favorable
+P0295,Ciberseguridad,Especialista en ciberseguridad,15,16,Híbrido,Mediana,30,2,4,3,3,3,4,3.4,Favorable
+P0296,Ciberseguridad,Especialista en ciberseguridad,59,95,Presencial,Grande,13,3,3,3,4,4,3,3.35,Favorable
+P0297,Desarrollador,Ingeniero de aplicaciones,28,47,Remoto,Mediana,28,2,2,2,2,3,2,2.15,Requiere mejora
+P0298,Experiencia de usuario,Diseñador UX,93,140,Presencial,Pequeña,36,5,2,3,2,3,4,2.7,Requiere mejora
+P0299,Experiencia de usuario,Diseñador UX,13,26,Remoto,Grande,33,2,4,4,3,4,3,3.65,Favorable
+P0300,Ciencia de datos,Especialista en analítica,26,42,Remoto,Grande,11,4,3,3,3,3,2,2.85,Requiere mejora
+P0301,Ciberseguridad,Especialista en ciberseguridad,27,66,Remoto,,120,1,1,2,1,4,2,1.85,Requiere mejora
+P0302,Ciencia de datos,Especialista en analítica,35,49,Presencial,Grande,46,5,4,4,2,3,2,3.15,Favorable
+P0303,Ciencia de datos,Científico de datos,17,32,Presencial,Mediana,38,1,4,4,3,4,3,3.65,Favorable
+P0304,Experiencia de usuario,Diseñador de producto,15,19,Híbrido,Grande,35,4,4,4,4,3,4,3.85,Favorable
+P0305,Desarrollador,Desarrollador web,12,21,Híbrido,Mediana,120,3,4,4,3,3,2,3.35,Favorable
+P0306,Ciencia de datos,Científico de datos,33,43,Presencial,Mediana,21,5,3,3,4,3,3,3.2,Favorable
+P0307,Desarrollador,Desarrollador web,12,33,Híbrido,Mediana,30,2,3,3,4,1,3,2.9,Requiere mejora
+P0308,Ciberseguridad,Ingeniero de seguridad,47,64,Presencial,Pequeña,29,4,4,5,5,5,4,4.6,Favorable
+P0309,Ciencia de datos,Especialista en analítica,48,61,Remoto,Grande,26,4,4,3,4,3,3,3.45,Favorable
+P0310,Ciberseguridad,Analista de seguridad,27,68,Presencial,Mediana,24,3,2,3,4,3,4,3.1,Favorable
+P0311,Desarrollador,Ingeniero de aplicaciones,34,45,Presencial,Grande,12,3,3,3,2,4,2,2.8,Requiere mejora
+P0312,Ciberseguridad,Ingeniero de seguridad,18,25,Híbrido,Mediana,28,4,3,3,2,2,2,2.5,Requiere mejora
+P0313,Desarrollador,Ingeniero de aplicaciones,48,65,Presencial,Pequeña,30,4,4,4,3,5,4,3.95,Favorable
+P0314,Ciberseguridad,Ingeniero de seguridad,9,18,Híbrido,Mediana,46,4,4,4,3,4,3,3.65,Favorable
+P0315,Desarrollador,Desarrollador web,50,73,Híbrido,Grande,27,3,4,2,4,5,3,3.5,Favorable
+P0316,Experiencia de usuario,Diseñador UX,9,15,Remoto,Mediana,10,3,2,4,2,4,4,3.1,Favorable
+P0317,Ciencia de datos,Analista de datos,13,24,Remoto,Grande,55,3,5,3,4,1,4,3.55,Favorable
+P0318,Desarrollador,Desarrollador de software,30,49,home office,Mediana,58,3,1,1,1,1,2,1.15,Requiere mejora
+P0319,Ciencia de datos,Analista de datos,19,48,Presencial,Pequeña,78,4,4,4,4,3,4,3.85,Favorable
+P0320,Experiencia de usuario,Diseñador de producto,42,44,Remoto,Pequeña,,4,4,4,4,5,4,4.15,Favorable
+P0321,Experiencia de usuario,Diseñador UX,11,25,Híbrido,,35,3,3,4,3,2,3,3.1,Favorable
+P0322,Ciberseguridad,Ingeniero de seguridad,16,33,Presencial,Pequeña,106,5,4,4,4,3,4,3.85,Favorable
+P0323,Ciberseguridad,Ingeniero de seguridad,36,71,Remoto,Mediana,89,4,1,3,1,2,2,1.8,Requiere mejora
+P0324,Experiencia de usuario,Diseñador de producto,24,37,Híbrido,Pequeña,11,1,3,2,3,3,3,2.75,Requiere mejora
+P0325,Desarrollador,Desarrollador web,11,16,Presencial,Mediana,66,3,5,3,4,4,4,4.0,Favorable
+P0326,Ciencia de datos,Analista de datos,12,34,Presencial,Pequeña,14,1,2,3,2,2,4,2.55,Requiere mejora
+P0327,Desarrollador,Desarrollador de software,63,74,Remoto,Mediana,40,1,5,5,5,4,4,4.7,Favorable
+P0328,Desarrollador,Ingeniero de aplicaciones,7,18,Presencial,Mediana,74,1,1,2,1,2,1,1.4,Requiere mejora
+P0329,Desarrollador,Desarrollador web,27,44,Presencial,Pequeña,26,3,3,3,3,3,4,3.15,Favorable
+P0330,Ciencia de datos,Científico de datos,12,28,Remoto,Mediana,58,2,4,3,4,4,4,3.75,Favorable
+P0331,Ciencia de datos,Analista de datos,16,23,Remoto,Mediana,7,2,3,3,3,2,3,2.85,Requiere mejora
+P0332,Ciberseguridad,Analista de seguridad,9,13,Híbrido,Mediana,18,2,3,4,4,4,5,3.9,Favorable
+P0333,Ciencia de datos,Analista de datos,13,23,Remoto,Grande,12,2,4,3,3,3,4,3.4,Favorable
+P0334,Experiencia de usuario,Diseñador UX,38,52,Presencial,Grande,10,2,3,3,3,3,2,2.85,Requiere mejora
+P0335,Ciberseguridad,Analista de seguridad,32,53,Híbrido,Pequeña,38,2,4,5,4,4,3,4.1,Favorable
+P0336,Ciberseguridad,Ingeniero de seguridad,19,22,Híbrido,Grande,26,2,3,4,3,3,2,3.1,Favorable
+P0337,Ciencia de datos,Científico de datos,30,43,Remoto,Mediana,104,4,4,3,2,3,4,3.2,Favorable
+P0338,Ciencia de datos,Analista de datos,29,54,Presencial,Grande,117,4,3,3,1,2,1,2.15,Requiere mejora
+P0339,Experiencia de usuario,Diseñador UX,17,21,Presencial,Pequeña,39,2,3,3,2,1,2,2.35,Requiere mejora
+P0340,Ciencia de datos,Científico de datos,51,82,Remoto,Pequeña,57,3,3,3,3,3,4,3.15,Favorable
+P0341,Desarrollador,Desarrollador web,33,43,Presencial,Grande,18,4,5,5,4,5,4,4.65,Favorable
+P0342,Desarrollador,Ingeniero de aplicaciones,22,54,Remoto,Pequeña,23,3,4,4,4,2,3,3.55,Favorable
+P0343,Desarrollador,Ingeniero de aplicaciones,22,25,Híbrido,Pequeña,33,3,4,4,4,3,4,3.85,Favorable
+P0344,Ciencia de datos,Analista de datos,7,19,Remoto,Mediana,36,4,2,2,1,1,2,1.65,Requiere mejora
+P0345,Ciencia de datos,Científico de datos,20,33,Presencial,Pequeña,8,2,2,3,4,2,2,2.65,Requiere mejora
+P0346,Ciberseguridad,Especialista en ciberseguridad,9,22,Remoto,Mediana,120,3,2,3,1,3,3,2.35,Requiere mejora
+P0347,Desarrollador,Desarrollador de software,15,18,Híbrido,Mediana,44,2,2,1,2,2,2,1.75,Requiere mejora
+P0348,Ciencia de datos,Especialista en analítica,15,18,Presencial,Grande,31,1,5,5,5,5,5,5.0,Favorable
+P0349,Experiencia de usuario,Investigador UX,27,32,Presencial,Pequeña,41,5,2,3,3,3,2,2.6,Requiere mejora
+P0350,Desarrollador,Desarrollador web,15,16,Híbrido,Mediana,67,3,3,3,3,3,3,3.0,Favorable
+P0351,Desarrollador,Desarrollador web,46,56,Híbrido,Mediana,32,2,3,3,4,4,2,3.2,Favorable
+P0352,Ciberseguridad,Especialista en ciberseguridad,24,46,Híbrido,Pequeña,37,4,3,2,4,4,3,3.1,Favorable
+P0353,Ciberseguridad,Ingeniero de seguridad,95,103,Remoto,Pequeña,20,1,4,4,5,5,5,4.5,Favorable
+P0354,Desarrollador,Ingeniero de aplicaciones,117,163,hibrido,Pequeña,,4,3,2,3,1,3,2.45,Requiere mejora
+P0355,Experiencia de usuario,Diseñador UX,40,61,Híbrido,Mediana,40,2,5,5,4,5,4,4.65,Favorable
+P0356,Ciencia de datos,Analista de datos,24,27,Presencial,Mediana,75,4,4,4,2,4,3,3.45,Favorable
+P0357,Ciencia de datos,Científico de datos,18,19,Híbrido,Grande,59,3,5,5,5,5,5,5.0,Favorable
+P0358,Experiencia de usuario,Diseñador UX,8,23,Presencial,Grande,18,4,3,2,3,2,4,2.75,Requiere mejora
+P0359,Experiencia de usuario,Investigador UX,26,58,Híbrido,Pequeña,,4,2,2,3,2,2,2.2,Requiere mejora
+P0360,Ciberseguridad,Analista de seguridad,15,19,Híbrido,Mediana,14,2,4,3,3,3,3,3.25,Favorable
+P0361,Desarrollador,Desarrollador de software,25,31,Híbrido,Pequeña,120,3,5,4,5,5,3,4.45,Favorable
+P0362,Desarrollador,Desarrollador de software,34,46,Híbrido,Mediana,32,4,4,3,4,3,4,3.6,Favorable
+P0363,Desarrollador,Ingeniero de aplicaciones,15,17,Presencial,Pequeña,33,4,4,2,4,3,3,3.2,Favorable
+P0364,Experiencia de usuario,Diseñador UX,8,20,Remoto,Pequeña,33,4,3,3,3,2,2,2.7,Requiere mejora
+P0365,Ciencia de datos,Especialista en analítica,49,66,Híbrido,Pequeña,45,4,3,4,2,2,3,2.9,Requiere mejora
+P0366,Experiencia de usuario,Diseñador UX,11,20,Presencial,Mediana,38,3,4,4,4,4,3,3.85,Favorable
+P0367,Ciberseguridad,Analista de seguridad,26,50,Híbrido,Grande,28,4,4,4,4,4,3,3.85,Favorable
+P0368,Desarrollador,Ingeniero de aplicaciones,22,43,Híbrido,Grande,31,2,4,3,3,3,4,3.4,Favorable
+P0369,Experiencia de usuario,Investigador UX,55,60,Presencial,Pequeña,34,2,3,3,3,2,4,3.0,Favorable
+P0370,Experiencia de usuario,Diseñador UX,21,28,Presencial,Pequeña,79,4,5,5,4,3,4,4.35,Favorable
+P0371,Ciencia de datos,Analista de datos,34,39,Presencial,Mediana,33,4,3,4,2,4,4,3.35,Favorable
+P0372,Experiencia de usuario,Diseñador de producto,7,15,Híbrido,Grande,17,1,4,5,5,4,5,4.6,Favorable
+P0373,Desarrollador,Ingeniero de aplicaciones,38,56,Híbrido,Pequeña,87,3,3,3,3,2,2,2.7,Requiere mejora
+P0374,Desarrollador,Ingeniero de aplicaciones,37,53,Híbrido,Pequeña,23,3,3,3,5,4,3,3.55,Favorable
+P0375,Desarrollador,Desarrollador de software,21,22,Presencial,Pequeña,13,2,3,3,3,3,3,3.0,Favorable
+P0376,Desarrollador,Ingeniero de aplicaciones,9,23,Remoto,Mediana,116,4,5,5,5,5,5,5.0,Favorable
+P0377,Desarrollador,Ingeniero de aplicaciones,40,45,Híbrido,Mediana,64,2,3,4,4,3,3,3.45,Favorable
+P0378,Desarrollador,Ingeniero de aplicaciones,11,30,Híbrido,Mediana,42,4,2,3,3,1,3,2.45,Requiere mejora
+P0379,Ciberseguridad,Especialista en ciberseguridad,34,59,Híbrido,Pequeña,46,3,5,5,4,5,5,4.8,Favorable
+P0380,Ciberseguridad,Especialista en ciberseguridad,16,24,Presencial,Pequeña,23,4,2,3,2,4,2,2.55,Requiere mejora
+P0381,Experiencia de usuario,Diseñador de producto,17,24,Presencial,Pequeña,34,2,4,3,4,2,3,3.3,Favorable
+P0382,Ciencia de datos,Especialista en analítica,27,43,Híbrido,Pequeña,27,4,4,4,4,4,4,4.0,Favorable
+P0383,Experiencia de usuario,Diseñador UX,11,27,Remoto,Grande,32,3,5,5,5,5,5,5.0,Favorable
+P0384,Desarrollador,Desarrollador web,23,57,Híbrido,Mediana,16,3,4,5,4,4,4,4.25,Favorable
+P0385,Desarrollador,Desarrollador de software,18,43,Remoto,Mediana,42,1,3,3,3,4,2,3.0,Favorable
+P0386,Desarrollador,Desarrollador web,49,60,Remoto,Mediana,23,5,4,2,3,4,3,3.15,Favorable
+P0387,Desarrollador,Desarrollador de software,21,44,Presencial,Mediana,67,3,4,5,5,5,5,4.75,Favorable
+P0388,Desarrollador,Desarrollador de software,36,66,Presencial,Mediana,34,4,2,2,3,1,2,2.05,Requiere mejora
+P0389,Experiencia de usuario,Diseñador UX,36,40,Remoto,Grande,26,4,1,2,2,1,1,1.45,Requiere mejora
+P0390,Ciberseguridad,Ingeniero de seguridad,39,78,Presencial,Pequeña,65,3,4,4,4,3,3,3.7,Favorable
+P0391,Ciberseguridad,Ingeniero de seguridad,21,29,Híbrido,,85,3,3,2,3,3,2,2.6,Requiere mejora
+P0392,Ciberseguridad,Especialista en ciberseguridad,17,47,Presencial,Pequeña,41,4,4,4,4,3,5,4.0,Favorable
+P0393,Ciencia de datos,Analista de datos,11,16,Remoto,Pequeña,29,3,4,3,3,5,4,3.7,Favorable
+P0394,Experiencia de usuario,Diseñador de producto,8,18,Remoto,Grande,49,3,3,1,3,3,2,2.35,Requiere mejora
+P0395,Ciencia de datos,Especialista en analítica,28,51,Remoto,Pequeña,47,2,4,4,5,4,5,4.35,Favorable
+P0396,Ciberseguridad,Especialista en ciberseguridad,48,72,Presencial,Grande,15,4,3,3,2,2,4,2.8,Requiere mejora
+P0397,Experiencia de usuario,Diseñador UX,29,48,Presencial,Grande,25,4,3,4,4,2,3,3.3,Favorable
+P0398,Ciencia de datos,Especialista en analítica,21,25,Remoto,Mediana,14,5,2,3,1,1,3,2.05,Requiere mejora
+P0399,Experiencia de usuario,Investigador UX,44,50,Remoto,Mediana,85,5,4,3,4,3,3,3.45,Favorable
+P0400,Ciencia de datos,Científico de datos,7,17,Remoto,Grande,46,4,1,1,1,2,2,1.3,Requiere mejora
+P0451,Experiencia de usuario,Diseñador de producto,14,21,Remoto,Mediana,22,2,4,4,3,4,3,3.65,Favorable
+P0452,Ciberseguridad,Especialista en ciberseguridad,34,40,Remoto,Grande,63,3,4,4,4,3,4,3.85,Favorable
+P0453,Experiencia de usuario,Diseñador UX,24,30,Presencial,Mediana,23,5,3,3,3,4,2,3.0,Favorable
+P0454,Ciberseguridad,Ingeniero de seguridad,46,86,Presencial,Mediana,15,5,2,3,4,2,2,2.65,Requiere mejora
+P0455,Experiencia de usuario,Investigador UX,33,36,Presencial,Grande,34,2,4,3,5,5,5,4.25,Favorable
+P0456,Ciencia de datos,Analista de datos,55,88,Presencial,Pequeña,37,4,3,4,4,4,4,3.75,Favorable
+P0457,Experiencia de usuario,Diseñador UX,13,22,Presencial,Pequeña,75,3,3,3,3,4,3,3.15,Favorable
+P0458,Ciberseguridad,Ingeniero de seguridad,29,33,Presencial,Mediana,25,5,2,2,2,3,2,2.15,Requiere mejora
+P0459,Ciencia de datos,Analista de datos,29,50,Híbrido,Pequeña,,3,3,3,2,2,2,2.5,Requiere mejora
+P0460,Ciencia de datos,Especialista en analítica,59,131,Remoto,Pequeña,39,1,3,2,2,1,1,1.95,Requiere mejora
+P0461,Ciencia de datos,Especialista en analítica,33,42,Presencial,Mediana,26,3,5,3,3,3,4,3.65,Favorable
+P0462,Experiencia de usuario,Investigador UX,27,56,Presencial,Mediana,53,2,3,4,4,3,3,3.45,Favorable
+P0463,Desarrollador,Desarrollador de software,49,63,Híbrido,Grande,39,4,3,3,3,3,3,3.0,Favorable
+P0464,Ciberseguridad,Analista de seguridad,12,19,Presencial,Grande,45,2,4,4,4,4,3,3.85,Favorable
+P0465,Ciberseguridad,Ingeniero de seguridad,32,45,Híbrido,Mediana,,2,4,2,4,4,3,3.35,Favorable
+P0466,Ciencia de datos,Científico de datos,32,34,Híbrido,Mediana,8,3,3,4,2,3,3,3.05,Favorable
+P0467,Experiencia de usuario,Diseñador UX,19,36,Híbrido,Grande,28,5,3,4,4,5,3,3.75,Favorable
+P0468,Experiencia de usuario,Diseñador UX,11,26,Híbrido,Grande,24,4,4,4,4,5,5,4.3,Favorable
+P0469,Ciencia de datos,Analista de datos,31,40,Presencial,Mediana,48,4,4,5,5,4,4,4.45,Favorable
+P0470,Experiencia de usuario,Diseñador UX,17,27,Presencial,Mediana,58,4,3,3,2,4,3,2.95,Requiere mejora
+P0471,Ciberseguridad,Ingeniero de seguridad,21,25,Remoto,Mediana,48,3,4,4,5,3,3,3.9,Favorable
+P0472,Ciencia de datos,Especialista en analítica,23,29,Híbrido,Grande,19,3,4,4,4,4,5,4.15,Favorable
+P0473,Experiencia de usuario,Diseñador de producto,28,74,Presencial,Mediana,74,3,4,3,3,2,3,3.1,Favorable
+P0474,Experiencia de usuario,Diseñador de producto,27,31,Remoto,Mediana,67,3,2,1,1,2,1,1.4,Requiere mejora
+P0475,Desarrollador,Desarrollador de software,31,38,Presencial,Mediana,88,3,4,4,4,2,3,3.55,Favorable
+P0476,Experiencia de usuario,Diseñador UX,37,54,Presencial,Mediana,85,1,5,5,5,4,4,4.7,Favorable
+P0477,Ciencia de datos,Científico de datos,19,33,Híbrido,Pequeña,14,5,3,3,3,2,2,2.7,Requiere mejora
+P0478,Desarrollador,Desarrollador de software,27,68,Presencial,Pequeña,46,3,3,1,3,3,2,2.35,Requiere mejora
+P0479,Desarrollador,Desarrollador de software,59,110,Remoto,Grande,74,3,2,3,2,3,3,2.55,Requiere mejora
+P0480,Desarrollador,Desarrollador web,78,122,Presencial,Mediana,100,3,4,4,4,3,4,3.85,Favorable
+P0481,Ciberseguridad,Ingeniero de seguridad,25,28,Híbrido,Mediana,39,2,5,4,5,3,3,4.15,Favorable
+P0482,Desarrollador,Desarrollador web,54,61,Remoto,Pequeña,9,3,3,2,3,4,3,2.9,Requiere mejora
+P0483,Ciencia de datos,Especialista en analítica,36,47,Híbrido,Mediana,98,3,2,2,1,2,1,1.65,Requiere mejora
+P0484,Ciberseguridad,Ingeniero de seguridad,57,60,Remoto,Pequeña,20,2,4,4,3,3,4,3.65,Favorable
+P0485,Ciencia de datos,Analista de datos,43,80,Híbrido,Mediana,19,2,3,3,3,3,3,3.0,Favorable
+P0486,Desarrollador,Ingeniero de aplicaciones,21,30,Híbrido,Mediana,27,4,5,3,5,4,3,4.05,Favorable
+P0487,Desarrollador,Desarrollador web,28,65,Remoto,Pequeña,13,3,3,4,3,3,3,3.25,Favorable
+P0488,Experiencia de usuario,Investigador UX,26,35,Remoto,Grande,33,3,3,3,4,3,2,3.05,Favorable
+P0489,Ciencia de datos,Científico de datos,87,97,Presencial,Mediana,36,2,4,4,4,5,3,4.0,Favorable
+P0490,Experiencia de usuario,Investigador UX,31,35,Híbrido,Mediana,33,4,3,2,3,3,3,2.75,Requiere mejora
+P0491,Ciberseguridad,Analista de seguridad,32,50,Híbrido,Pequeña,16,4,3,1,2,1,3,2.0,Requiere mejora
+P0492,Desarrollador,Ingeniero de aplicaciones,100,167,Híbrido,Grande,66,4,4,3,4,3,2,3.3,Favorable
+P0493,Ciencia de datos,Científico de datos,11,18,Presencial,Mediana,24,4,3,2,3,3,2,2.6,Requiere mejora
+P0494,Ciberseguridad,Ingeniero de seguridad,29,38,Presencial,Pequeña,29,2,3,2,2,2,3,2.4,Requiere mejora
+P0495,Ciberseguridad,Especialista en ciberseguridad,11,30,Presencial,Mediana,65,3,3,2,2,1,3,2.25,Requiere mejora
+P0496,Ciberseguridad,Ingeniero de seguridad,27,45,Presencial,Mediana,105,2,4,3,3,3,4,3.4,Favorable
+P0497,Desarrollador,Desarrollador web,12,32,Remoto,Grande,51,4,3,3,2,3,2,2.65,Requiere mejora
+P0498,Ciencia de datos,Especialista en analítica,35,45,Presencial,Mediana,70,3,4,2,2,3,3,2.8,Requiere mejora
+P0499,Experiencia de usuario,Diseñador UX,20,41,Presencial,Pequeña,39,2,1,3,1,2,1,1.65,Requiere mejora
+P0500,Desarrollador,Ingeniero de aplicaciones,17,35,Híbrido,Pequeña,39,3,3,2,3,2,3,2.6,Requiere mejora
+P0501,Desarrollador,Desarrollador web,32,37,Presencial,Grande,14,2,4,3,4,5,4,3.9,Favorable
+P0502,Ciberseguridad,Ingeniero de seguridad,27,51,Híbrido,Pequeña,45,4,2,3,4,4,3,3.1,Favorable
+P0503,Ciencia de datos,Científico de datos,18,37,Remoto,Pequeña,16,3,4,3,3,4,4,3.55,Favorable
+P0504,Ciencia de datos,Analista de datos,28,36,Híbrido,Pequeña,61,3,3,3,3,3,2,2.85,Requiere mejora
+P0505,Desarrollador,Desarrollador web,43,70,Presencial,Mediana,47,3,2,3,3,3,3,2.75,Requiere mejora
+P0506,Ciencia de datos,Científico de datos,21,32,Presencial,Grande,24,1,3,3,2,4,3,2.95,Requiere mejora
+P0507,Ciberseguridad,Especialista en ciberseguridad,69,74,Presencial,Mediana,49,1,2,2,4,4,3,2.85,Requiere mejora
+P0508,Desarrollador,Ingeniero de aplicaciones,25,41,Presencial,Mediana,87,5,3,3,3,5,2,3.15,Favorable
+P0509,Desarrollador,Ingeniero de aplicaciones,23,33,Presencial,Grande,106,3,4,4,4,5,5,4.3,Favorable
+P0510,Experiencia de usuario,Diseñador de producto,10,28,Presencial,Grande,71,3,4,4,3,3,4,3.65,Favorable
+P0511,Experiencia de usuario,Diseñador UX,16,28,Híbrido,Mediana,120,4,3,3,4,4,3,3.35,Favorable
+P0512,Desarrollador,Desarrollador de software,36,42,Presencial,Pequeña,13,4,3,3,4,3,2,3.05,Favorable
+P0513,Desarrollador,Desarrollador web,51,56,Remoto,Mediana,13,3,4,4,4,5,5,4.3,Favorable
+P0514,Desarrollador,Desarrollador de software,44,83,PRESENCIAL,Mediana,23,4,4,5,4,3,3,3.95,Favorable
+P0515,Ciencia de datos,Analista de datos,12,21,Presencial,Grande,47,2,4,2,3,3,3,3.0,Favorable
+P0516,Experiencia de usuario,Investigador UX,45,61,Híbrido,Grande,11,2,3,3,4,3,2,3.05,Favorable
+P0517,Desarrollador,Desarrollador de software,28,50,Remoto,Pequeña,57,3,4,5,4,5,3,4.25,Favorable
+P0518,Desarrollador,Desarrollador de software,62,74,Remoto,Mediana,82,2,5,4,4,4,3,4.1,Favorable
+P0519,Ciberseguridad,Ingeniero de seguridad,22,24,hibrido,Grande,60,3,3,1,2,3,1,2.0,Requiere mejora
+P0520,Experiencia de usuario,Investigador UX,9,22,Remoto,Mediana,23,3,4,4,3,3,4,3.65,Favorable
+P0521,Ciencia de datos,Analista de datos,22,32,Híbrido,Pequeña,10,1,3,4,3,3,3,3.25,Favorable
+P0522,Ciencia de datos,Científico de datos,27,38,Híbrido,Pequeña,17,2,4,3,3,3,4,3.4,Favorable
+P0523,Ciberseguridad,Ingeniero de seguridad,22,33,Remoto,Pequeña,9,2,2,4,4,5,2,3.35,Favorable
+P0524,Experiencia de usuario,Investigador UX,7,10,Remoto,Pequeña,120,4,3,3,4,2,2,2.9,Requiere mejora
+P0525,Ciencia de datos,Analista de datos,40,69,Presencial,Mediana,37,3,3,3,3,4,3,3.15,Favorable
+P0526,Ciencia de datos,Especialista en analítica,6,16,Presencial,Grande,60,3,3,2,3,2,3,2.6,Requiere mejora
+P0527,Ciberseguridad,Analista de seguridad,22,41,Híbrido,Pequeña,34,4,3,5,4,4,5,4.15,Favorable
+P0528,Ciberseguridad,Analista de seguridad,39,44,Presencial,Mediana,17,3,4,4,4,3,4,3.85,Favorable
+P0529,Desarrollador,Desarrollador de software,13,16,Híbrido,Grande,65,2,2,3,2,2,3,2.4,Requiere mejora
+P0530,Ciencia de datos,Científico de datos,5,9,Presencial,Mediana,31,4,3,2,1,2,2,2.05,Requiere mejora
+P0531,Desarrollador,Ingeniero de aplicaciones,34,39,Híbrido,Grande,14,5,3,2,3,3,3,2.75,Requiere mejora
+P0532,Ciberseguridad,Especialista en ciberseguridad,11,12,Presencial,Mediana,25,4,2,2,1,3,3,2.1,Requiere mejora
+P0533,Ciberseguridad,Ingeniero de seguridad,11,20,Híbrido,,77,2,5,5,5,4,5,4.85,Favorable
+P0534,Desarrollador,Ingeniero de aplicaciones,55,80,Presencial,Mediana,67,1,3,3,3,3,2,2.85,Requiere mejora
+P0535,Experiencia de usuario,Diseñador de producto,48,53,Remoto,Mediana,106,2,2,2,2,2,2,2.0,Requiere mejora
+P0536,Ciencia de datos,Científico de datos,38,83,Presencial,Mediana,25,2,4,5,5,4,4,4.45,Favorable
+P0537,Ciberseguridad,Analista de seguridad,26,52,Presencial,Mediana,20,2,4,3,3,4,4,3.55,Favorable
+P0538,Ciberseguridad,Ingeniero de seguridad,44,79,Presencial,Grande,26,5,3,1,2,2,3,2.15,Requiere mejora
+P0539,Desarrollador,Desarrollador de software,22,44,Presencial,Grande,20,3,3,3,4,4,4,3.5,Favorable
+P0540,Experiencia de usuario,Diseñador UX,28,66,Presencial,Grande,31,3,4,2,4,4,4,3.5,Favorable
+P0541,Ciberseguridad,Analista de seguridad,11,19,Remoto,Pequeña,84,3,3,2,2,2,1,2.1,Requiere mejora
+P0542,Experiencia de usuario,Diseñador de producto,15,31,Híbrido,Pequeña,15,3,4,5,4,5,5,4.55,Favorable
+P0543,Experiencia de usuario,Diseñador UX,45,70,Híbrido,Mediana,29,2,4,5,4,4,5,4.4,Favorable
+P0544,Desarrollador,Desarrollador web,65,77,Remoto,Mediana,87,5,3,3,3,3,4,3.15,Favorable
+P0545,Ciencia de datos,Analista de datos,69,80,Presencial,Grande,35,4,4,3,3,3,3,3.25,Favorable
+P0546,Ciencia de datos,Científico de datos,25,28,Híbrido,Mediana,41,4,5,4,5,4,5,4.6,Favorable
+P0547,Desarrollador,Ingeniero de aplicaciones,59,67,Presencial,Grande,75,3,3,2,4,3,4,3.1,Favorable
+P0548,Desarrollador,Desarrollador web,18,38,Híbrido,Grande,32,3,3,3,3,4,2,3.0,Favorable
+P0549,Desarrollador,Ingeniero de aplicaciones,62,67,Híbrido,Mediana,49,2,5,4,5,5,5,4.75,Favorable
+P0550,Ciencia de datos,Especialista en analítica,21,24,Híbrido,Mediana,38,4,3,2,1,2,1,1.9,Requiere mejora
