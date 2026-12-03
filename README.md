@@ -26,12 +26,12 @@ La comparación en el conjunto de prueba también puede ejecutarse desde la term
 |---|---|
 | 1 y 2. Datos y exploración | Limpieza, cruce por `id_persona`, distribuciones y correlación de Pearson. [Consigna](proyectoFinal.pdf) |
 | 3. Perfil laboral | KNN con cinco vecinos, árbol de decisión con Gini, validación cruzada, F1 macro y matriz de confusión. [KNN](knn.pdf#page=3), [árboles](arbolesDecision.pdf#page=4), [clasificación](clasificacion.pdf#page=4) |
-| 4. Desempeño | Regresión lineal simple y múltiple. Se comparan con la media de entrenamiento mediante MSE y R². [Regresión lineal](diapositivasRegresion.pdf#page=5) |
+| 4. Desempeño y validación de las sugerencias | Regresión lineal simple y múltiple frente a la media de entrenamiento. La validación repetida compara el MSE de las regresiones y la cobertura de las dos áreas sugeridas. [Regresión lineal](diapositivasRegresion.pdf#page=5) |
 | 5. Orientación | Hasta dos perfiles para explorar, sus intereses declarados y una actividad por área. |
 
 ## Elección entre los modelos del curso
 
-La base enlazada contiene cuatro perfiles laborales etiquetados y un índice de desempeño numérico. Se elige el clasificador por F1 macro en validación cruzada y se compara la regresión por el error observado en los 45 casos de prueba. Las demás decisiones se apoyan en el tipo de datos y el alcance del proyecto.
+La base enlazada contiene cuatro perfiles laborales etiquetados y un índice de desempeño numérico. Con los 105 egresados de entrenamiento se eligen el clasificador por F1 macro y la regresión por MSE en validación cruzada. Los otros 45 egresados se reservan para evaluar los resultados.
 
 | Tema y modelos | Decisión | Motivo para este proyecto |
 |---|---|---|
@@ -55,4 +55,4 @@ La base enlazada contiene cuatro perfiles laborales etiquetados y un índice de 
 - **Comparación con intereses.** KNN con intereses obtuvo un F1 macro de 0,379 en validación. La fecha de medición de los intereses es desconocida. La orientación usa el árbol académico y muestra los intereses junto a sus puntajes.
 - El ejemplo P0002 sugiere ciencia de datos y experiencia de usuario. En prueba, las dos opciones del árbol incluyeron el perfil observado en 29 de 45 casos. La referencia de los dos perfiles más frecuentes lo incluyó en 27. En validación repetida, la referencia obtuvo una cobertura de 58,9 % y el árbol, de 52,3 %.
 
-El apartado 6 muestra las comprobaciones de ejecución y el 7 documenta la validación repetida. El reporte incluye esa evidencia. Completen los nombres y discutan en equipo cómo explicar la matriz de confusión, los errores de regresión y el alcance de las sugerencias.
+Para preparar la demostración, revisen la matriz de confusión, comparen los errores de regresión e interpreten el ejemplo de orientación junto con la cobertura de las sugerencias. Completen los nombres de los tres integrantes antes de entregar.
