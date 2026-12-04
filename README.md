@@ -12,7 +12,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m jupyterlab Proyecto_final_Jupyter.ipynb
 ```
 
-En JupyterLab, ejecuta todas las celdas con el kernel de Python del entorno. En la primera celda puedes cambiar `carpeta_datos`, `carpeta_figuras` o `id_estudiante`. También puedes consultar las cuatro áreas de otro estudiante activo con `orientar_estudiante("P0001")` después del apartado 5.
+En JupyterLab, ejecuta todas las celdas con el kernel Python 3 (ipykernel) del entorno. En la celda de configuración puedes cambiar `carpeta_datos`, `carpeta_figuras` o `id_estudiante`. También puedes consultar las cuatro áreas de otro estudiante activo con `orientar_estudiante("P0001")` después del apartado 5.
 
 La comparación en el conjunto de prueba también puede ejecutarse desde la terminal. `--datos` indica la carpeta de los CSV, `--id` el estudiante activo y `--figuras` la carpeta donde se guardan las tres gráficas PNG. El script busca los CSV junto a su archivo por defecto.
 
@@ -24,10 +24,10 @@ La comparación en el conjunto de prueba también puede ejecutarse desde la term
 
 | Apartado del cuaderno | Método |
 |---|---|
-| 1 y 2. Datos y exploración | Limpieza, cruce por `id_persona`, distribuciones y correlación de Pearson. [Consigna](proyectoFinal.pdf) |
-| 3. Perfil laboral | KNN con cinco vecinos, árbol de decisión con Gini, validación cruzada, F1 macro y matriz de confusión. [KNN](knn.pdf#page=3), [árboles](arbolesDecision.pdf#page=4), [clasificación](clasificacion.pdf#page=4) |
-| 4. Desempeño y validación de las sugerencias | Regresión lineal simple y múltiple frente a la media de entrenamiento. La validación repetida compara el MSE de las regresiones y la cobertura de las dos áreas sugeridas. [Regresión lineal](diapositivasRegresion.pdf#page=5) |
-| 5. Orientación | Hasta dos perfiles para explorar, sus intereses declarados y una actividad por área. |
+| 1 y 2. Calidad de los datos y análisis exploratorio | Limpieza, cruce por `id_persona`, distribuciones y correlación de Pearson. [Consigna](proyectoFinal.pdf) |
+| 3 y 4. Aplicación y evaluación de la clasificación | KNN con cinco vecinos, árbol de decisión con Gini, validación cruzada, F1 macro y matriz de confusión. [KNN](knn.pdf#page=3), [árboles](arbolesDecision.pdf#page=4), [clasificación](clasificacion.pdf#page=4) |
+| 3 y 4. Aplicación y evaluación de las regresiones | Regresión lineal simple y múltiple frente a la media de entrenamiento. La validación repetida compara el MSE de las regresiones. También se evalúa la cobertura de las dos áreas sugeridas. [Regresión lineal](diapositivasRegresion.pdf#page=5) |
+| 5. Propuesta de recomendación | Hasta dos perfiles para explorar, sus intereses declarados y una actividad por área. |
 
 ## Elección entre los modelos del curso
 
